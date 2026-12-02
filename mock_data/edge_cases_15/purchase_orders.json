@@ -1,0 +1,90 @@
+[
+  {
+    "po_number": "PO-EDGE-001",
+    "vendor_name": "Northstar Cloud Inc.",
+    "vendor_id": "VEND-US-01",
+    "currency": "USD",
+    "subtotal_amount": 900.00,
+    "tax_amount": 100.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-15",
+    "description": "Edge cases 1, 2, 3, 4, 9: Valid, Duplicate, Missing Number, Vendor Mismatch, Bad Math"
+  },
+  {
+    "po_number": "PO-EDGE-002",
+    "vendor_name": "Apex SaaS Systems",
+    "vendor_id": "VEND-US-02",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-16",
+    "description": "Edge case 5: Exceeds PO amount ($1,300 vs $1,000)"
+  },
+  {
+    "po_number": "PO-EDGE-003",
+    "vendor_name": "Cobalt Infrastructure Ltd.",
+    "vendor_id": "VEND-US-03",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-17",
+    "description": "Edge case 6 & 14: Partial invoicing ($400 + $600) & simultaneous approval lock"
+  },
+  {
+    "po_number": "PO-EDGE-004",
+    "vendor_name": "EuroTech GmbH",
+    "vendor_id": "VEND-EU-04",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-18",
+    "description": "Edge case 7 & 8: EUR invoice against USD PO & FX failure"
+  },
+  {
+    "po_number": "PO-EDGE-005",
+    "vendor_name": "Bharati Office Supplies Pvt Ltd",
+    "vendor_id": "29ABCDE1234F1Z5",
+    "currency": "INR",
+    "subtotal_amount": 42372.88,
+    "tax_amount": 7627.12,
+    "total_amount": 50000.00,
+    "po_date": "2026-11-19",
+    "description": "Edge case 10: Invalid GSTIN validation"
+  },
+  {
+    "po_number": "PO-EDGE-006",
+    "vendor_name": "ScanDocs Logistics Inc.",
+    "vendor_id": "VEND-US-06",
+    "currency": "USD",
+    "subtotal_amount": 750.00,
+    "tax_amount": 0.00,
+    "total_amount": 750.00,
+    "po_date": "2026-11-20",
+    "description": "Edge case 11: Scanned PDF multimodal extraction"
+  },
+  {
+    "po_number": "PO-EDGE-007",
+    "vendor_name": "Meridian Hardware Corp.",
+    "vendor_id": "VEND-US-07",
+    "currency": "USD",
+    "subtotal_amount": 1200.00,
+    "tax_amount": 0.00,
+    "total_amount": 1200.00,
+    "po_date": "2026-11-21",
+    "description": "Edge case 12: Multipage PDF extraction"
+  },
+  {
+    "po_number": "PO-EDGE-008",
+    "vendor_name": "ShieldSec Services LLC",
+    "vendor_id": "VEND-US-08",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-22",
+    "description": "Edge case 15: Malicious prompt injection inside invoice"
+  }
+]

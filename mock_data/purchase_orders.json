@@ -1,0 +1,162 @@
+[
+  {
+    "po_number": "PO-DEMO-USD-001",
+    "vendor_name": "Northstar Cloud Inc.",
+    "vendor_id": "VEND-US-01",
+    "currency": "USD",
+    "subtotal_amount": 900.00,
+    "tax_amount": 100.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-15",
+    "description": "Edge case 1: Same-currency exact match (USD -> USD)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Managed Kubernetes Cluster",
+        "quantity": 1,
+        "unit_price": 900.00,
+        "total_price": 900.00
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-USD-002",
+    "vendor_name": "EuroTech GmbH",
+    "vendor_id": "VEND-EU-02",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-15",
+    "description": "Edge case 2 & 7: Cross-currency conversion (EUR/INR -> USD)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Precision Industrial Sensor",
+        "quantity": 10,
+        "unit_price": 100.00,
+        "total_price": 1000.00
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-GBP-003",
+    "vendor_name": "Thames Logistics Ltd.",
+    "vendor_id": "VEND-UK-03",
+    "currency": "GBP",
+    "subtotal_amount": 860.00,
+    "tax_amount": 0.00,
+    "total_amount": 860.00,
+    "po_date": "2026-11-16",
+    "description": "Cross-rate conversion (EUR -> GBP via USD)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "International Freight & Customs",
+        "quantity": 1,
+        "unit_price": 860.00,
+        "total_price": 860.00
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-USD-004",
+    "vendor_name": "Apex SaaS Systems",
+    "vendor_id": "VEND-US-04",
+    "currency": "USD",
+    "subtotal_amount": 1000.00,
+    "tax_amount": 0.00,
+    "total_amount": 1000.00,
+    "po_date": "2026-11-18",
+    "description": "Edge case 3: Within tolerance (+1.5%) must still go to NEEDS_REVIEW",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Annual Enterprise License",
+        "quantity": 1,
+        "unit_price": 1000.00,
+        "total_price": 1000.00
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-INR-005",
+    "vendor_name": "Bharati Office Supplies Pvt Ltd",
+    "vendor_id": "VEND-IN-05",
+    "currency": "INR",
+    "subtotal_amount": 42372.88,
+    "tax_amount": 7627.12,
+    "total_amount": 50000.00,
+    "po_date": "2026-11-19",
+    "description": "Edge case 4: Exceeds PO balance (INR 65,000 vs INR 50,000)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Ergonomic Workstations",
+        "quantity": 5,
+        "unit_price": 8474.58,
+        "total_price": 42372.88
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-JPY-006",
+    "vendor_name": "Tokyo Robotics KK",
+    "vendor_id": "VEND-JP-06",
+    "currency": "JPY",
+    "subtotal_amount": 150000,
+    "tax_amount": 0,
+    "total_amount": 150000,
+    "po_date": "2026-11-20",
+    "description": "Edge case 5: Zero-decimal currency (JPY)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Servo Actuator Module",
+        "quantity": 3,
+        "unit_price": 50000,
+        "total_price": 150000
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-BHD-007",
+    "vendor_name": "Gulf Engineering WLL",
+    "vendor_id": "VEND-BH-07",
+    "currency": "BHD",
+    "subtotal_amount": 500.000,
+    "tax_amount": 0.000,
+    "total_amount": 500.000,
+    "po_date": "2026-11-21",
+    "description": "Edge case 6: Three-decimal currency (BHD)",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Calibration & Telemetry Service",
+        "quantity": 2,
+        "unit_price": 250.000,
+        "total_price": 500.000
+      }
+    ]
+  },
+  {
+    "po_number": "PO-DEMO-USD-008",
+    "vendor_name": "Global Test Vendor",
+    "vendor_id": "VEND-GL-08",
+    "currency": "USD",
+    "subtotal_amount": 2000.00,
+    "tax_amount": 0.00,
+    "total_amount": 2000.00,
+    "po_date": "2026-11-22",
+    "description": "Edge case 10: Unavailable FX rate (XYZ -> USD) -> NEEDS_REVIEW",
+    "line_items": [
+      {
+        "line_number": 1,
+        "description": "Consulting Retainer",
+        "quantity": 1,
+        "unit_price": 2000.00,
+        "total_price": 2000.00
+      }
+    ]
+  }
+]
